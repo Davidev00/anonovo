@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090b">
+  <title>Para você 💗</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="carta.css">
+</head>
+<body class="letter-page">
+  <main class="letter-scene">
+    <a class="back-link" href="index.html">← Voltar para a flor</a>
+    <p class="eyebrow">UMA SURPRESA FEITA COM CARINHO</p>
+    <h1 class="letter-heading">Para você</h1>
+    <p class="hint">Toque no cartão para abrir ✨</p>
+
+    <section class="letter-stage" aria-label="Cartão especial">
+      <button class="envelope-button" id="envelopeButton" type="button" aria-label="Abrir o cartão" aria-expanded="false">
+        <img class="card-front-image" src="cartao.jpg" alt="" draggable="false">
+        <canvas class="crystal-canvas" id="crystalCanvas" aria-hidden="true"></canvas>
+      </button>
+
+      <article class="message-card" id="messageCard" aria-labelledby="insideTitle" tabindex="-1" hidden>
+        <span class="message-crystal crystal-one" aria-hidden="true">✧</span>
+        <span class="message-crystal crystal-two" aria-hidden="true">✦</span>
+        <img class="inside-flower" src="flor-sem-fundo.png" alt="" aria-hidden="true">
+        <h2 class="inside-title" id="insideTitle">Você é especial!</h2>
+        <p class="message">
+          Eu queria te falar uma coisa que já faz um tempo que guardo comigo.
+          Talvez você nem imagine, mas o carinho que sinto por você vai além de uma simples amizade.
+        </p>
+        <p class="message">
+          Com o passar do tempo, fui percebendo que você se tornou alguém muito especial para mim.
+          Alguém que tenho vontade de cuidar, de ver feliz e de ter por perto.
+        </p>
+        <p class="message">
+          Quero que saiba que oro por você todos os dias, peço a Deus que cuide da sua vida,
+          guie seus passos e realize os desejos do seu coração. E não faço isso por obrigação,
+          mas porque você realmente importa para mim.
+        </p>
+        <p class="message">
+          Não sei exatamente como você vai receber tudo isso, mas não queria continuar guardando
+          esse sentimento sem ao menos ser sincero com você. Gosto de você de uma maneira diferente,
+          e gostaria muito de saber se existe a possibilidade de construirmos algo além dessa amizade.
+        </p>
+        <p class="message">
+          Independentemente da sua resposta, quero que saiba que meu carinho e respeito por você
+          são verdadeiros.
+        </p>
+      </article>
+    </section>
+
+    <button class="replay" id="replay" type="button" hidden>Ver novamente ↻</button>
+    <p class="footer">Feito especialmente para arrancar um sorriso seu 💞</p>
+  </main>
+  <script src="carta.js"></script>
+</body>
+</html>
